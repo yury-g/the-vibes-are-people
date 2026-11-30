@@ -1,18 +1,18 @@
 {
-  "checked": "2026-11-23T06:56:24.308Z",
+  "checked": "2026-11-30T06:59:22.274Z",
   "profiles": [
     {
       "person": "Gene Kogan",
       "account": "genekogan",
       "source": "https://genekogan.com/",
       "basis": "Artist website links GitHub account",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "va2rosa.com",
           "url": "https://github.com/genekogan/va2rosa.com",
           "description": "personal website",
-          "pushedAt": "2026-11-17T17:47:13Z",
+          "pushedAt": "2026-11-28T03:22:45Z",
           "language": "JavaScript",
           "license": null
         },
@@ -39,30 +39,30 @@
       "account": "golanlevin",
       "source": "https://github.com/golanlevin/exercises",
       "basis": "Named author and public creative-coding repositories",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
-          "name": "axis",
-          "url": "https://github.com/golanlevin/axis",
-          "description": "A whimsical interactive data visualization, commissioned by the Whitney Museum for its Artport website, which allows its users to connect three countries into a conceptual \"Axis\" defined by their common properties.",
-          "pushedAt": "2026-11-22T22:39:38Z",
+          "name": "DrawingWithMachines",
+          "url": "https://github.com/golanlevin/DrawingWithMachines",
+          "description": "Resources for the CMU Drawing with Machines Course",
+          "pushedAt": "2026-11-29T00:49:10Z",
           "language": "JavaScript",
-          "license": "MIT"
+          "license": null
+        },
+        {
+          "name": "60-212",
+          "url": "https://github.com/golanlevin/60-212",
+          "description": "Repository for Course 60-212 at CMU",
+          "pushedAt": "2026-11-25T21:27:00Z",
+          "language": "JavaScript",
+          "license": null
         },
         {
           "name": "golanlevin.github.io",
           "url": "https://github.com/golanlevin/golanlevin.github.io",
           "description": "Website for Golan Levin",
-          "pushedAt": "2026-11-22T22:26:11Z",
+          "pushedAt": "2026-11-25T07:33:31Z",
           "language": "JavaScript",
-          "license": null
-        },
-        {
-          "name": "lectures",
-          "url": "https://github.com/golanlevin/lectures",
-          "description": "Lectures used in my pedagogy",
-          "pushedAt": "2026-11-22T22:25:55Z",
-          "language": "Processing",
           "license": null
         }
       ]
@@ -72,8 +72,16 @@
       "account": "kylemcdonald",
       "source": "https://kylemcdonald.net/",
       "basis": "Artist website links GitHub toolkits",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
+        {
+          "name": "kylemcdonald.net",
+          "url": "https://github.com/kylemcdonald/kylemcdonald.net",
+          "description": "Repository for my website: things that can't be hosted elsewhere.",
+          "pushedAt": "2026-11-24T19:58:00Z",
+          "language": "HTML",
+          "license": null
+        },
         {
           "name": "voice-in-my-head",
           "url": "https://github.com/kylemcdonald/voice-in-my-head",
@@ -89,14 +97,6 @@
           "pushedAt": "2026-11-18T15:51:51Z",
           "language": "Rust",
           "license": "MIT"
-        },
-        {
-          "name": "eyes-closed-mirror",
-          "url": "https://github.com/kylemcdonald/eyes-closed-mirror",
-          "description": "A browser mirror that shows you yourself with your eyes closed: fast image edit + MediaPipe/optical-flow tracking + WebGL face substitution",
-          "pushedAt": "2026-11-15T20:48:54Z",
-          "language": "JavaScript",
-          "license": null
         }
       ]
     },
@@ -105,7 +105,7 @@
       "account": "lmccart",
       "source": "https://github.com/lmccart",
       "basis": "Named creator profile linked to p5.js",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "ITS_TIME",
@@ -138,7 +138,7 @@
       "account": "tchoi8",
       "source": "https://ems.andrew.cmu.edu/2013/author/taeyoon/index.html",
       "basis": "CMU course profile links GitHub account",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "tchoi8.github.io",
@@ -171,8 +171,16 @@
       "account": "tegacodes",
       "source": "https://github.com/tegacodes",
       "basis": "Named artist profile and teaching repositories",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
+        {
+          "name": "Satellite_Imagery_DL",
+          "url": "https://github.com/tegacodes/Satellite_Imagery_DL",
+          "description": "",
+          "pushedAt": "2026-11-25T19:27:30Z",
+          "language": "Python",
+          "license": null
+        },
         {
           "name": "EccentricEngineeringGradStudio",
           "url": "https://github.com/tegacodes/EccentricEngineeringGradStudio",
@@ -188,14 +196,6 @@
           "pushedAt": "2026-06-29T13:23:46Z",
           "language": "HTML",
           "license": null
-        },
-        {
-          "name": "slop-evader",
-          "url": "https://github.com/tegacodes/slop-evader",
-          "description": "Search the world before generative AI",
-          "pushedAt": "2026-05-23T19:48:18Z",
-          "language": "JavaScript",
-          "license": null
         }
       ]
     },
@@ -204,30 +204,30 @@
       "account": "yury-g",
       "source": "https://github.com/yury-g/the-vibes-are-people",
       "basis": "Project owner account confirmed in this project",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
-          "name": "the-vibes-are-people",
-          "url": "https://github.com/yury-g/the-vibes-are-people",
-          "description": "The Vibes Are People: moving studies, recipes, and human ingredients",
-          "pushedAt": "2026-11-16T07:00:33Z",
-          "language": "JavaScript",
-          "license": null
-        },
-        {
-          "name": "nearby-buddy",
-          "url": "https://github.com/yury-g/nearby-buddy",
-          "description": "Proximity-sensitive backpack buddies: ESP32-S3 firmware, animated faces, student AI handoff, and a printable enclosure. Educational prototype.",
-          "pushedAt": "2026-11-12T01:40:23Z",
+          "name": "OpenToy-Coursework",
+          "url": "https://github.com/yury-g/OpenToy-Coursework",
+          "description": "OpenToy course work in progress through January 10, 2027. Toy apps, animated guides, device firmware, schematics and 3D models.",
+          "pushedAt": "2026-11-27T21:33:08Z",
           "language": "HTML",
           "license": "MIT"
         },
         {
-          "name": "Toy-Hackery-Pilots",
-          "url": "https://github.com/yury-g/Toy-Hackery-Pilots",
-          "description": "Toy Hackery mechanical toy pilots and printable lesson prototypes. Pilot 10: windowed stud-and-tube building brick.",
-          "pushedAt": "2026-10-30T21:27:02Z",
+          "name": "yury-g",
+          "url": "https://github.com/yury-g/yury-g",
+          "description": "Hardware, small tools, and things that respond to a heartbeat.",
+          "pushedAt": "2026-11-25T18:13:54Z",
           "language": null,
+          "license": null
+        },
+        {
+          "name": "the-vibes-are-people",
+          "url": "https://github.com/yury-g/the-vibes-are-people",
+          "description": "The Vibes Are People: moving studies, recipes, and human ingredients",
+          "pushedAt": "2026-11-23T06:56:34Z",
+          "language": "JavaScript",
           "license": null
         }
       ]
@@ -237,7 +237,7 @@
       "account": "ofZach",
       "source": "https://openframeworks.cc/ofBook/chapters/animation.html",
       "basis": "Named openFrameworks author and linked code examples",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "bodyWorkshopTiat",
@@ -270,7 +270,7 @@
       "account": "REAS",
       "source": "https://gray.reas.com/information",
       "basis": "Artist's official archived information page explicitly links @REAS under CODE.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "OmniaExNatura",
@@ -303,7 +303,7 @@
       "account": "shiffman",
       "source": "https://thecodingtrain.com/about",
       "basis": "Official About page identifies Dan Shiffman and links his personal GitHub account under Dan's socials.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "Semantic-Search-Images",
@@ -336,7 +336,7 @@
       "account": "ojack",
       "source": "https://ojack.xyz/about/",
       "basis": "Artist's official About page links directly to github.com/ojack.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "hydra-helpers",
@@ -369,13 +369,13 @@
       "account": "Chakazul",
       "source": "https://chakazul.github.io/lenia.html",
       "basis": "Author's Lenia portal identifies Bert Wang-Chak Chan in its bibliography and links Lenia source to github.com/Chakazul/Lenia; home page identifies Bert Chan.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "chakazul.github.io",
           "url": "https://github.com/Chakazul/chakazul.github.io",
           "description": "",
-          "pushedAt": "2026-11-20T09:18:39Z",
+          "pushedAt": "2026-11-24T05:02:56Z",
           "language": "JavaScript",
           "license": null
         },
@@ -402,13 +402,13 @@
       "account": "cwreynolds",
       "source": "https://www.red3d.com/cwr/",
       "basis": "Official home page links software notes at cwreynolds.github.io; that site names Craig Reynolds, links back to red3d.com, and includes a github.com/cwreynolds link.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "evoflock",
           "url": "https://github.com/cwreynolds/evoflock",
           "description": "Evolution flocking",
-          "pushedAt": "2026-11-23T04:41:12Z",
+          "pushedAt": "2026-11-30T00:03:06Z",
           "language": "C++",
           "license": "MIT"
         },
@@ -435,7 +435,7 @@
       "account": "isohedral",
       "source": "https://cs.uwaterloo.ca/~csk/",
       "basis": "University of Waterloo faculty home page explicitly lists Github: isohedral.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "heesch-sat",
@@ -468,7 +468,7 @@
       "account": "jaredstarbell",
       "source": "https://www.jaredstarbell.com/about/",
       "basis": "Artist's About page identifies Jared S Tarbell and directly links code repositories at github.com/jaredstarbell?tab=repositories.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "AsemicIllustrationI",
@@ -501,7 +501,7 @@
       "account": "inconvergent",
       "source": "https://inconvergent.net/",
       "basis": "Official artist site names Anders Hoff as inconvergent and describes his generative code; GitHub profile links back to this exact domain and repeats its Boxtype project and writing. Official site text verified via search index because direct retrieval returned 403.",
-      "checked": "2026-11-23T06:56:24.308Z",
+      "checked": "2026-11-30T06:59:22.274Z",
       "projects": [
         {
           "name": "inconvergent",
