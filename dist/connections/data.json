@@ -746,6 +746,12 @@
       "placement": "In the collection"
     },
     {
+      "id": "person-walter-hess",
+      "name": "Walter Hess",
+      "study": null,
+      "placement": "In Ingredients"
+    },
+    {
       "id": "person-woody-vasulka",
       "name": "Woody Vasulka",
       "study": null,
@@ -1190,6 +1196,10 @@
     {
       "id": "recipe-feedback-buffers",
       "name": "Feedback buffers"
+    },
+    {
+      "id": "recipe-lenticular",
+      "name": "Lenticular"
     }
   ],
   "relationships": [
@@ -2584,6 +2594,18 @@
       "dates": null,
       "checked": null,
       "review": "imported"
+    },
+    {
+      "person": "person-walter-hess",
+      "target": "recipe-lenticular",
+      "kind": "contribution",
+      "role": "Patented cylindrical-lens arrangement (US1128979A)",
+      "detail": "Filed June 1, 1912 and published February 16, 1915, describing adjacent cylindrical lens elements routing alternating subdivisions of a stereoscopic image pair by viewing angle, and discussing an earlier opaque-line parallax screen.",
+      "source": "https://patents.google.com/patent/US1128979A/en",
+      "sourceLabel": "Walter Hess, Stereoscopic picture, US1128979A (1915)",
+      "dates": null,
+      "checked": "2026-12-03",
+      "review": "checked"
     },
     {
       "person": "person-frieder-nake",

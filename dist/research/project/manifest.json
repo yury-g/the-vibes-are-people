@@ -10,8 +10,8 @@
     {
       "source": "docs/WORK_LOG.md",
       "file": "files/WORK_LOG.md",
-      "bytes": 2835,
-      "sha256": "0ce1d3b5f86b303d2d0495e2209c74f9b1f6ef61e7d19eb3c72fe179dcc12c6b"
+      "bytes": 3310,
+      "sha256": "73319d425d440164fb1eac8c8d5d94dd9ac534dc6f214804ea6507751c601711"
     },
     {
       "source": "dist/connections/graph.js",
@@ -172,8 +172,8 @@
     {
       "source": "README.md",
       "file": "files/README.md",
-      "bytes": 8300,
-      "sha256": "5f37381d510c0e13def0d38ac86e50395d09381df72b39da838ccb9622255b89"
+      "bytes": 9447,
+      "sha256": "4fc8594e8ec97d04c0c127eac817ff6de443e41a46c52e24fc7977b96958b725"
     },
     {
       "source": "CONTRIBUTING.md",
@@ -196,8 +196,8 @@
     {
       "source": "research/connections-coverage.json",
       "file": "files/connections-coverage.json",
-      "bytes": 7048,
-      "sha256": "e6466a0a7cd20abbb9ff3f6fb616393ea4b16796caf58541868ae7c0b4b03c72"
+      "bytes": 7086,
+      "sha256": "ed6416ef06efe6918dca846033878f70fe763a71c231e9d7a563d2d673f336f1"
     },
     {
       "source": "research/eyebeam-connections.json",
@@ -220,20 +220,20 @@
     {
       "source": "research/eyebeam-application-language.md",
       "file": "files/eyebeam-application-language.md",
-      "bytes": 2794,
-      "sha256": "18a58043638f65033eeba27f44bbd8fa921bddf2ca6ad45632e3d311384c77e1"
+      "bytes": 5276,
+      "sha256": "287a71337666a6753237746bddfccc7afed6f1c4d8cd7f55fc200a8efde12d1e"
     },
     {
       "source": "dist/connections/data.json",
       "file": "files/data.json",
-      "bytes": 170263,
-      "sha256": "5c86f8327511fc3c9ba1449ed6d93abd8a53a009148e065f409ce817dae7c212"
+      "bytes": 171129,
+      "sha256": "df8a001df1094d1be97d7d0c941966ad9803eb4b8abfb0da80070d8f4a4b558e"
     },
     {
       "source": "dist/notes/ingredients/technique-provenance.json",
       "file": "files/technique-provenance.json",
-      "bytes": 65076,
-      "sha256": "80fab56fa95542e0c6cb407aa9edfe3d951e59b0198e747c23dab51f29da4e23"
+      "bytes": 66205,
+      "sha256": "f584ff47d0cc2a3b4c806a14834f5b219f96e4af62f1c262e82ba15dc76659da"
     },
     {
       "source": "scripts/build-connections.mjs",

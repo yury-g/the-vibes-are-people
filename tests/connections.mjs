@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {build,validate} from '../scripts/build-connections.mjs';
+const expectedRecipes=JSON.parse(readFileSync(new URL('../dist/notes/ingredients/technique-provenance.json',import.meta.url),'utf8')).length;
 const graph=await build();
-assert.equal(graph.recipes.length,40);
+assert.equal(graph.recipes.length,expectedRecipes);
 assert.equal(graph.relationships.filter(r=>r.kind==='documented path').length,8);
 assert.equal(new Set(graph.people.map(p=>p.id)).size,graph.people.length);
 assert.ok(graph.relationships.some(r=>r.review==='imported'));

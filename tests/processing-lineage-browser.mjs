@@ -36,7 +36,7 @@ try{
  await page.getByRole('link',{name:'Processing Foundation’s tools, teachers and creative-coding lineage'}).waitFor();
  await page.waitForFunction(()=>document.body.dataset.connectionSearch==='ready');
  await page.locator('#people-search').fill('Processing Foundation');
- const count=await page.locator('.tile:visible').count();assert.ok(count>0&&count<40,'Existing recipe search discovers checked foundation links');
+ const count=await page.locator('.tile:visible').count();assert.ok(count>0&&count<41,'Existing recipe search discovers checked foundation links');
  assert.deepEqual(errors,[]);
  console.log('PASS: organization → tool → people, reverse roles, inclusion, recipe discovery and mobile layout');
 }finally{await browser.close()}

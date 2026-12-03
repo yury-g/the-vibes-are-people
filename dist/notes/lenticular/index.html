@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lenticular View Interlacing and Millimeter Calibration — The Vibes Are People</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Illustrative screen view-selector model alongside downloadable millimeter pitch-test and two-view interlaced SVGs with a 100 mm verification ruler.">
+  <link rel="stylesheet" href="/notes/notes-nav.css?v=context-20260927">
+  <link rel="stylesheet" href="lenticular.css">
+  <link rel="stylesheet" href="/interface/section-links.css">
+  <script src="/interface/section-links.js" defer></script>
+</head>
+<body>
+  <nav class="notes-nav" aria-label="Project navigation">
+    <a class="notes-home" href="/" target="_top">THE VIBES ARE PEOPLE</a>
+    <a href="/notes/ingredients/people.html">People</a>
+    <a href="/notes/ingredients/techniques.html">Techniques</a>
+    <a aria-current="page" href="/notes/lenticular/">Lenticular study</a>
+  </nav>
+
+  <header class="study-header">
+    <a href="/notes/ingredients/techniques.html?recipe=Lenticular" class="brand">LENTICULAR <span>/ SEARCH ALIAS: LENSTICULAR</span></a>
+    <a class="back" href="/notes/ingredients/techniques.html?recipe=Lenticular">Back to Lenticular entry</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Conceptual screen model and millimeter print calibration</p>
+      <h1>Lenticular interlacing and optics</h1>
+      <p>
+        Alternating sub-strips of two images sit behind cylindrical lenses that direct light by viewing angle. <strong>This browser canvas is an illustrative normalized view selector (0–100%, not physical degrees):</strong> ordinary displays lack lenses and cannot refract views. OpenToy's browser WASM app and RLCD hardware target run one shared C++ core; print experiments here use exact millimeter SVGs.
+      </p>
+    </section>
+
+    <section class="workspace" aria-label="Interactive lenticular model">
+      <div class="canvas-wrap">
+        <canvas id="lenticular-canvas" width="540" height="360" aria-label="Conceptual lenticular view selector and interlacing diagram"></canvas>
+        <p id="mode-caption" class="caption"></p>
+      </div>
+
+      <aside class="controls" aria-label="Model and print calibration controls">
+        <div class="mode-group" role="group" aria-label="Select visual model">
+          <button type="button" data-mode="selector" aria-pressed="true">1. Normalized view selector</button>
+          <button type="button" data-mode="interlaced" aria-pressed="false">2. Interlaced strip prep</button>
+          <button type="button" data-mode="barrier" aria-pressed="false">3. Opaque slit / barrier grid</button>
+        </div>
+
+        <label for="angle-slider">
+          <span>Normalized view mix (0–100%, screen only) <strong id="angle-readout">25%</strong></span>
+          <input id="angle-slider" type="range" min="0" max="100" value="25">
+        </label>
+
+        <label for="pitch-slider">
+          <span>Screen strip repeat (px) <strong id="pitch-readout">12 px</strong></span>
+          <input id="pitch-slider" type="range" min="4" max="32" value="12">
+        </label>
+
+        <label for="offset-slider">
+          <span>Registration offset (px) <strong id="offset-readout">0 px</strong></span>
+          <input id="offset-slider" type="range" min="-8" max="8" value="0">
+        </label>
+
+        <fieldset class="cal-box">
+          <legend>Paper calibration (millimeter SVG export)</legend>
+          <div class="cal-grid">
+            <label for="lpi-input">
+              <span>Nominal lens LPI</span>
+              <input id="lpi-input" type="number" min="10" max="160" step="0.1" value="50">
+            </label>
+            <label for="step-lpi-input">
+              <span>Fine step (LPI)</span>
+              <input id="step-lpi-input" type="number" min="0.05" max="2" step="0.05" value="0.2">
+            </label>
+          </div>
+          <p id="cal-readout" class="cal-readout"></p>
+        </fieldset>
+
+        <div class="action-row">
+          <button id="motion-toggle" type="button" aria-pressed="true">Pause motion</button>
+          <button id="print-sheet-btn" type="button">Download calibration pitch-test SVG (mm)</button>
+          <button id="export-interlaced-svg-btn" type="button">Download 2-view interlaced SVG (calibrated LPI)</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="distinctions" aria-labelledby="distinctions-title">
+      <h2 id="distinctions-title">Key distinctions</h2>
+      <div class="cards">
+        <article>
+          <h3>Interlacing vs. lens sheet</h3>
+          <p>Interlacing prepares alternating sub-strips matched to the measured lens repeat (25.4 / LPI mm). Lamination behind cylindrical lenslets produces angular selection.</p>
+        </article>
+        <article>
+          <h3>Lens sheet vs. slit barrier</h3>
+          <p>A lens sheet refracts light across most of each aperture. An opaque parallax barrier blocks neighboring strips with dark mask bars (a contrast noted in Hess's 1915 patent).</p>
+        </article>
+        <article>
+          <h3>Two-view flip vs. stereo</h3>
+          <p>Flipping between two graphics uses the same stripe interleaving as left/right stereo pairs, while stereo perception also requires horizontally offset eye views.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="activity" aria-labelledby="activity-title">
+      <h2 id="activity-title">Paper calibration procedure <span class="status-tag">Physical test: pending</span></h2>
+      <p>Nominal LPI on lens-sheet packaging varies across printer drivers, paper stretch, and sheet batches. Calibrate with millimeter vector output rather than screen pixels:</p>
+      <ol>
+        <li><strong>Export the millimeter pitch-test SVG</strong> above with your sheet's nominal LPI and fine step (each band states its LPI and exact <code>25.4 / LPI</code> mm repeat).</li>
+        <li><strong>Print at 100% scale</strong> (disable fit-to-page and borderless expansion) and <strong>measure the 100 mm check ruler</strong> with a physical ruler before continuing.</li>
+        <li><strong>Align the lens sheet</strong> with lenticules parallel to the strips, step back to your <strong>intended viewing distance</strong>, inspect which band switches cleanly across its full length rather than in diagonal beats, and <strong>record that calibrated LPI</strong>.</li>
+        <li><strong>Enter the calibrated LPI and download the matching 2-view interlaced SVG</strong> (separate from the pitch-test pattern), print at 100%, verify its 100 mm check bar, align behind the lenticules, and log any crosstalk.</li>
+      </ol>
+      <p class="boundary-note"><strong>Verification status:</strong> Illustrative screen study, millimeter SVG generation, and OpenToy C++/WASM engine are software-tested; printed output measurement and physical lens-sheet registration remain <strong>pending</strong>.</p>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Primary references and OpenToy implementation</h2>
+      <ul>
+        <li><strong>Walter Hess — Stereoscopic picture (<a href="https://patents.google.com/patent/US1128979A/en" target="_blank" rel="noopener noreferrer">US1128979A</a>):</strong> Filed June 1, 1912; published February 16, 1915. Documents adjacent cylindrical lens elements, subdivided view pairs, angular selection, and comparison to an opaque-line screen.</li>
+        <li><strong>DP Lenticular (<a href="https://dplenticular.com/support-service/faq/lenticular-printing/" target="_blank" rel="noopener noreferrer">Lenticular printing FAQ</a>):</strong> Guidance on measuring exact pitch prior to interlacing, printer/viewing distance effects, and lamination.</li>
+        <li><strong>Triaxes (<a href="https://triaxes.com/docs/Pitch-test-en/Description.html" target="_blank" rel="noopener noreferrer">Lenticular pitch test</a>):</strong> Selecting cleanly switching calibration bands without borderless scaling.</li>
+        <li><strong>OpenToy core (separate from illustrative page JS):</strong> <a href="https://yury-g.github.io/OpenToy-Coursework/vibes/" target="_blank" rel="noopener noreferrer">OpenToy Vibes WASM and RLCD 400×300 Engine</a> · <a href="https://github.com/yury-g/OpenToy-Coursework/tree/main/library/visual-techniques" target="_blank" rel="noopener noreferrer">Visual Techniques Catalog</a> · <a href="/#recipe=Lenticular">Lenticular entry in Vibes</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/notes/ingredients/techniques.html?recipe=Lenticular">Return to Lenticular entry and human ingredients</a>
+    <span>The Vibes Are People · Conceptual study and sourced references</span>
+  </footer>
+
+  <script type="module" src="lenticular.js"></script>
+</body>
+</html>
