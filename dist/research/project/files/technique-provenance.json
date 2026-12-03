@@ -1272,5 +1272,23 @@
       }
     ],
     "caveat": "Digital frame-buffer feedback is a broad technique; analog-video precedents and later software tools are distinct contributions."
+  },
+  {
+    "name": "Lenticular",
+    "aliases": [
+      "Lensticular"
+    ],
+    "contributors": [
+      {
+        "name": "Walter Hess",
+        "role": "Patented cylindrical-lens arrangement (US1128979A)",
+        "detail": "Filed June 1, 1912 and published February 16, 1915, describing adjacent cylindrical lens elements routing alternating subdivisions of a stereoscopic image pair by viewing angle, and discussing an earlier opaque-line parallax screen.",
+        "url": "https://patents.google.com/patent/US1128979A/en",
+        "source": "Walter Hess, Stereoscopic picture, US1128979A (1915)",
+        "review": "checked",
+        "checked": "2026-12-03"
+      }
+    ],
+    "caveat": "Lenticular imagery has many optical and printing contributors and no single inventor represented here. Hess US1128979A documents a specific cylindrical-lens stereoscopic arrangement; DP Lenticular and Triaxes document pitch calibration for physical lens sheets. An ordinary screen selector is only a conceptual model and cannot reproduce true directional lens-sheet optics; an opaque slit/barrier grid occludes rather than refracts."
   }
 ]

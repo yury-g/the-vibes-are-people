@@ -14,7 +14,7 @@ An interactive atlas of algorithmic art, the people behind its techniques, and t
 
 `dist/` contains the deployable static website, animated studies, portraits and their source records. `research/` preserves checked relationship records, archive discovery notes, coverage reports and an Eyebeam application narrative **draft**, not a submitted application. `scripts/` contains deterministic data rebuild and research-export tools. `tests/` includes browser and data checks; some older tests are inherited from the original personal-site project.
 
-The current collection includes 21 animated artist studies, 40 recipes with 105 named contributors (108 inherited credits and eight newly checked credits), 127 linked people, eight inherited person-to-person paths, 51 checked institutional, educational and research relationships, and 41 language/tool connections across 18 people (37 documented, four inferred). The live contribution ledger adds Boids / flocking as a 41st sourced recipe (without an animated tile). These counts describe this edition, not an exhaustive history of algorithmic art. The code layer links 16 verified GitHub accounts, four author-attributed archives and one separately labeled studio association.
+The current collection includes 21 animated artist studies, 41 recipes (40 Pardesco catalog techniques plus a sourced [Lenticular study](https://thevibesarepeople.com/notes/lenticular/)) with 106 named contributors (108 inherited credits and nine newly checked credits), 128 linked people, eight inherited person-to-person paths, 51 checked institutional, educational and research relationships, and 41 language/tool connections across 18 people (37 documented, four inferred). The live contribution ledger adds Boids / flocking as a sourced entry (without an animated tile). These counts describe this edition, not an exhaustive history of algorithmic art. The code layer links 16 verified GitHub accounts, four author-attributed archives and one separately labeled studio association.
 
 ## Explore the records
 
@@ -93,3 +93,7 @@ The short agent entry point is [/agent.txt](dist/agent.txt). This extends the
 existing GitHub contribution system; copying a mission does not start an agent.
 Read the [specification](research/SWARM-ATTRIBUTION.md) and [work log](docs/WORK_LOG.md).
 Run `node tests/swarm-attribution.mjs` for status, mission and credit-export checks.
+
+## Linked OpenToy implementation
+
+The [OpenToy Vibes app](https://yury-g.github.io/OpenToy-Coursework/vibes/) runs live techniques with controls and offline credits. Its [catalog, class outline and maintenance guide](https://github.com/yury-g/OpenToy-Coursework/tree/main/library/visual-techniques) cover reusable code and device ports. This site remains the independent teaching/reference collection. The [lenticular study](https://thevibesarepeople.com/notes/lenticular/) includes a screen model and millimetre print files; physical lens-sheet testing is still pending.

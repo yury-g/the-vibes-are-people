@@ -69,6 +69,13 @@ function renderLabel(){
     if(photo?.personId){const profile=element('a','person-profile','Open person’s study ↗');profile.href=`/notes/ingredients/people.html?person=${encodeURIComponent(photo.personId)}`;copy.append(profile)}
     attachConnections(copy,person.name,{recipe:record.name});row.append(imageColumn,copy);panel.append(row);
   });
+  if(record.name==='Lenticular'){
+    const studyLinks=element('p','lenticular-study-links');
+    studyLinks.append(sourceLink('Interactive lenticular and pitch calibration study','/notes/lenticular/'));
+    studyLinks.lastChild.target='_top';
+    studyLinks.append(document.createTextNode(' · '),sourceLink('DP Lenticular guide','https://dplenticular.com/support-service/faq/lenticular-printing/'),document.createTextNode(' · '),sourceLink('Triaxes pitch test','https://triaxes.com/docs/Pitch-test-en/Description.html'),document.createTextNode(' · '),sourceLink('OpenToy live engine (C++/WASM)','https://yury-g.github.io/OpenToy-Coursework/vibes/'));
+    panel.append(studyLinks);
+  }
   panel.append(element('p','provenance-note',record.caveat));
 }
 new MutationObserver(renderLabel).observe($('#detail-title'),{childList:true,subtree:true});
@@ -83,7 +90,7 @@ function applyFilter(){
     const record=tileRecords.get(tile);
     const name=tile.querySelector('.tile-label').textContent;
     const inFamily=family==='All'||tile.querySelector('.tile-family').textContent===family;
-    const matches=!query||[name,connectionTerms.get(name)||'',...(record?.contributors||[]).map(p=>p.name)].some(value=>value.toLocaleLowerCase().includes(query));
+    const matches=!query||[name,connectionTerms.get(name)||'',...(record?.aliases||[]),...(record?.contributors||[]).map(p=>p.name)].some(value=>value.toLocaleLowerCase().includes(query));
     tile.hidden=!(inFamily&&matches);if(!tile.hidden)shown++;
   });
   $('#count').textContent=`${shown} / ${tiles.length} RECIPES`;
@@ -122,7 +129,7 @@ connectionData.then(async graph=>{
 
 // Exact recipe links open the existing animated tile, preserving its controller.
 const requestedRecipe=new URL(location.href).searchParams.get('recipe');
-if(requestedRecipe){const tile=tiles.find(t=>t.querySelector('.tile-label').textContent===requestedRecipe);if(tile){search.value='';document.querySelector('#filters button')?.click();applyFilter();tile.click()}}
+if(requestedRecipe){const norm=requestedRecipe.trim().toLocaleLowerCase();const tile=tiles.find(t=>{const label=t.querySelector('.tile-label').textContent;const rec=byName.get(label);return label.toLocaleLowerCase()===norm||(rec?.aliases||[]).some(a=>a.toLocaleLowerCase()===norm);});if(tile){search.value='';document.querySelector('#filters button')?.click();applyFilter();tile.click()}}
 
 const additionsHost=document.querySelector('#agent-additions');
 if(additionsHost){additionsHost.append(element('h2','','New sourced ingredients'),element('p','',agentState.live?'Agent contributions after two AI source checks. Follow the evidence; automated review can be wrong.':'Showing the deployed snapshot; the live contribution feed is unavailable.'));

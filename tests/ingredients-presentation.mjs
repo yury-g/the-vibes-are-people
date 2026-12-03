@@ -48,7 +48,7 @@ try {
   assert.equal(await page.locator('#detail').isVisible(),false);
   await page.goto(base+'/notes/ingredients/techniques.html');
   await page.waitForSelector('.tile');
-  assert.equal(await page.locator('.tile').count(),40);
+  assert.equal(await page.locator('.tile').count(),41);
   await page.getByRole('button',{name:'Signal & interference',exact:true}).click();
   assert.equal(await page.locator('.tile:visible').count(),3);
   await page.locator('.tile:visible').first().click();
@@ -57,7 +57,7 @@ try {
   await page.frameLocator('#people iframe').locator('.card').first().waitFor();
   await page.frameLocator('#ingredients iframe').locator('.tile').first().waitFor();
   assert.equal(await page.frameLocator('#people iframe').locator('.card').count(),21);
-  assert.equal(await page.frameLocator('#ingredients iframe').locator('.tile').count(),40);
+  assert.equal(await page.frameLocator('#ingredients iframe').locator('.tile').count(),41);
   await page.getByRole('button',{name:'Ingredients',exact:true}).click();
   assert.equal(await page.locator('#people .page-content').getAttribute('inert'),'');
   assert.equal(await page.locator('#ingredients .page-content').getAttribute('inert'),null);
@@ -82,5 +82,5 @@ try {
   assert.equal(await page.locator('#unmix-panel').isVisible(),true);
   releaseManifest();
   assert.deepEqual(errors,[]);
-  console.log('PASS: B shares all 21 people and 40 techniques; ingredient flow, provenance, connections and filtering work.');
+  console.log('PASS: B shares all 21 people and 41 techniques; ingredient flow, provenance, connections and filtering work.');
 } finally { await browser.close(); }

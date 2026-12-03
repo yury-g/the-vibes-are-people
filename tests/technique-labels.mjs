@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
+const expectedRecipes=JSON.parse(readFileSync(new URL('../dist/notes/ingredients/technique-provenance.json',import.meta.url),'utf8')).length;
 const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const page=await browser.newPage({viewport:{width:1440,height:1000}});
@@ -8,7 +10,7 @@ const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{
  await page.goto(base+'/notes/ingredients/techniques.html');
  await page.waitForSelector('body[data-provenance="ready"][data-portraits="ready"]');
- assert.equal(await page.locator('.tile .people-preview').count(),40,'Every existing technique must expose its human ingredients');
+ assert.equal(await page.locator('.tile .people-preview').count(),expectedRecipes,'Every existing technique must expose its human ingredients');
  await page.locator('.tile').first().click();
  await page.waitForSelector('#human-ingredients .ingredient-person');
  assert.match(await page.locator('#human-ingredients').innerText(),/Robert Bridson/);
@@ -23,12 +25,12 @@ try{
  await page.locator('#close').click();
  await page.locator('#people-search').fill('Perlin');
  assert.ok(await page.locator('.tile:visible').count()>0);
- assert.ok(await page.locator('.tile:visible').count()<40);
+ assert.ok(await page.locator('.tile:visible').count()<expectedRecipes);
  await page.locator('#people-search').fill('NoPersonWithThisName');
  assert.equal(await page.locator('.tile:visible').count(),0);
  assert.equal(await page.locator('#recipe-empty').isVisible(),true);
  await page.locator('#people-search').fill('');
- assert.equal(await page.locator('.tile:visible').count(),40);
+ assert.equal(await page.locator('.tile:visible').count(),expectedRecipes);
  await page.getByRole('button',{name:'Signal & interference',exact:true}).click();
  assert.equal(await page.locator('.tile:visible').count(),3);
  await page.locator('.tile:visible').first().click();
@@ -45,12 +47,12 @@ try{
  await page.route('**/portrait-map.json',route=>route.abort());
  await page.goto(base+'/notes/ingredients/techniques.html');
  await page.waitForSelector('body[data-provenance=ready]');
- assert.equal(await page.locator('.people-preview').count(),40,'Missing portraits must not block human provenance');
+ assert.equal(await page.locator('.people-preview').count(),expectedRecipes,'Missing portraits must not block human provenance');
  await page.unroute('**/portrait-map.json');
  await page.route('**/portrait-map.json',()=>{});
  await page.goto(base+'/notes/ingredients/techniques.html');
  await page.waitForSelector('body[data-provenance=ready]',{timeout:3000});
- assert.equal(await page.locator('.people-preview').count(),40,'Stalled portraits must not block human provenance');
+ assert.equal(await page.locator('.people-preview').count(),expectedRecipes,'Stalled portraits must not block human provenance');
  assert.deepEqual(errors,[]);
- console.log('PASS: all 40 food labels, named coauthors, source links, portrait reuse, navigation, person search, family filtering and phone layout.');
+ console.log(`PASS: all ${expectedRecipes} food labels, named coauthors, source links, portrait reuse, navigation, person search, family filtering and phone layout.`);
 }finally{await browser.close()}
